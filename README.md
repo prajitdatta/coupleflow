@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://static.wixstatic.com/media/68ad1b_96c952149d584505bdfc30a3cbf36795~mv2.jpg" alt="CoupleFlow" width="80" height="80" style="border-radius: 16px;">
-</p>
+
 
 <h1 align="center">💕 CoupleFlow — 30-Day Couple's Workout Plan</h1>
 
@@ -97,56 +95,6 @@ The app includes a variety of exercise types that alternate between partner move
 
 ---
 
-## 🚀 Getting Started
-
-### Play Online (Recommended)
-
-👉 **[https://prajitdatta.github.io/](https://prajitdatta.github.io/)**
-
-Just open the link on your phone browser. Bookmark it for easy access!
-
-### Run Locally
-
-```bash
-git clone https://github.com/prajitdatta/coupleflow.git
-cd coupleflow
-open index.html
-# or
-python -m http.server 8000
-```
-
-### Add to Home Screen (iOS/Android)
-
-For the best experience, add CoupleFlow to your home screen:
-
-**iOS**: Open in Safari → Tap Share → "Add to Home Screen"
-**Android**: Open in Chrome → Tap ⋮ menu → "Add to Home Screen"
-
----
-
-## 📁 Project Structure
-
-```
-coupleflow/
-├── index.html          # Complete app (single-file PWA)
-├── README.md           # This file
-└── LICENSE             # MIT License
-```
-
-The entire app lives in one `index.html` file. This is intentional for maximum portability — share the file, host it anywhere, or just open it locally.
-
----
-
-## <a name="tech-stack"></a>🛠 Tech Stack
-
-- **HTML5** — Semantic, accessible markup
-- **CSS3** — Custom properties, flexbox, grid, keyframe animations
-- **Vanilla JavaScript** — ES6+ with zero framework overhead
-- **SVG** — Procedural stick-figure animation engine
-- **Google Fonts** — Baloo 2 + Quicksand typeface pairing
-- **localStorage** — Client-side progress persistence
-
----
 
 ## 🎨 Design Philosophy
 
